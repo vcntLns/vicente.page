@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elige tu gato</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Elige tu gato</h1>
+        <p class="subtitle">Vota por tu gato favorito</p>
+        
+        <div class="voting-area">
+            <div class="cat-card" id="cat1">
+                <div class="winner-crown">👑</div>
+                <img src="gatos/gato1.jpg" alt="Gato 1" class="cat-image">
+                <div class="cat-name">Gato 1</div>
+                <div class="vote-count" id="votes1">0 votos</div>
+                <button class="vote-btn" onclick="vote(1)">Votar por este gato</button>
+            </div>
+            
+            <div class="cat-card" id="cat2">
+                <div class="winner-crown">👑</div>
+                <img src="gatos/gato2.jpg" alt="Gato 2" class="cat-image">
+                <div class="cat-name">Gato 2</div>
+                <div class="vote-count" id="votes2">0 votos</div>
+                <button class="vote-btn" onclick="vote(2)">Votar por este gato</button>
+            </div>
+        </div>
+        
+        <div class="total-votes">
+            <strong>Total de votos: <span id="totalVotes">0</span></strong>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
